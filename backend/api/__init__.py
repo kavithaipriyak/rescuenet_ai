@@ -1,0 +1,1 @@
+﻿"""RescueNet AI backend package."""

@@ -1,0 +1,1 @@
+﻿"""RescueNet AI events package."""

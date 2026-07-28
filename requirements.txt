@@ -1,0 +1,36 @@
+# ============================================================
+# RescueNet AI – Python dependencies
+# ============================================================
+
+# --- Web framework ---
+fastapi==0.115.14
+uvicorn[standard]==0.35.0
+python-multipart==0.0.32        # required for OAuth2 form login
+
+# --- Pydantic & settings ---
+pydantic==2.13.4
+pydantic-settings==2.10.1
+pydantic[email]                 # EmailStr support (installs email-validator)
+
+# --- Database ---
+sqlalchemy[asyncio]==2.0.41
+asyncpg==0.31.0                 # PostgreSQL async driver
+alembic==1.16.4                  # Database migrations
+
+# --- Authentication ---
+python-jose[cryptography]==3.5.0  # JWT tokens
+bcrypt==5.0.0                     # Password hashing (used directly, not via passlib)
+
+# --- HTTP client (for agent stubs / integration tests) ---
+httpx==0.28.1
+
+# --- AI / ML (agent layer stubs) ---
+# No heavy ML deps required – agents use rule-based heuristics
+# Add scikit-learn / transformers here when real models are integrated
+
+# --- Utilities ---
+python-dotenv==1.1.1              # Load .env automatically
+
+# ============================================================
+# Dev / testing extras (install with: pip install -r requirements-dev.txt)
+# ============================================================
